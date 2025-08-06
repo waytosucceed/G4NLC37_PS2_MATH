@@ -1,0 +1,165 @@
+{
+  "heading": "Symmetry",
+  "topics": [
+    {
+        "heading": "Symmetry",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": "A picture appears on a magic tree. Is the dotted line a line of symmetry?<br><img width='25%' src='./assests/images/question/1.png'>",
+    "options": [
+      {"text": "Yes"},
+      {"text": "No"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": "Another glowing picture appears. Does the dotted line split it into two equal halves?<br><img width='25%' src='./assests/images/question/2.png'>",
+    "options": [
+      {"text": "Yes"},
+      {"text": "No"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": "A shiny image floats in front of them. Is it symmetrical?<br><img width='25%' src='./assests/images/question/3.png'>",
+    "options": [
+      {"text": "Yes"},
+      {"text": "No"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": "A strange picture appears. Is the dotted line a line of symmetry?<br><img width='25%' src='./assests/images/question/4.png'>",
+    "options": [
+      {"text": "Yes"},
+      {"text": "No"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": "The letter X glows on a tree trunk. How many lines of symmetry does it have?<br><img width='25%' src='./assests/images/question/5.png'>",
+    "options": [
+      {"text": "Two"},
+      {"text": "Four"},
+      {"text": "One"},
+      {"text": "Three"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": "A magical shape shines in the forest air. How many lines of symmetry does it have?<br><img width='25%' src='./assests/images/question/6.png'>",
+    "options": [
+      {"text": "Two"},
+      {"text": "Five"},
+      {"text": "Three"},
+      {"text": "One"}
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 7,
+    "question": "Which letter carved on a glowing branch has symmetry?",
+    "options": [
+      {"image": "./assests/images/option/1.png"},
+      {"image": "./assests/images/option/2.png"},
+      {"image": "./assests/images/option/3.png"},
+      {"image": "./assests/images/option/4.png"}
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 8,
+    "question": "How many lines of symmetry does the letter M in the forest light have?<br><img width='25%' src='./assests/images/question/7.png'>",
+    "options": [
+      {"text": "0"},
+      {"text": "1"},
+      {"text": "2"},
+      {"text": "3"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": "A polygon floats above a sparkling pond. How many lines of symmetry does it have?<br><img width='25%' src='./assests/images/question/8.png'>",
+    "options": [
+      {"text": "0"},
+      {"text": "1"},
+      {"text": "2"},
+      {"text": "3"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": "A balanced shape appears on a glowing leaf. How many lines of symmetry does it have?<br><img width='25%' src='./assests/images/question/9.png'>",
+    "options": [
+      {"text": "1"},
+      {"text": "2"},
+      {"text": "3"},
+      {"text": "4"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": "A shining pentagon hovers in the mist. How many lines of symmetry does this geometrical shape have?<br><img width='25%' src='./assests/images/question/10.png'>",
+    "options": [
+      {"text": "4"},
+      {"text": "3"},
+      {"text": "2"},
+      {"text": "5"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": "Two glowing figures spin slowly. Which has rotational symmetry?<br><img width='45%' src='./assests/images/question/11.png'>",
+    "options": [
+      {"text": "Only figure A"},
+      {"text": "Only figure B"},
+      {"text": "Both A and B"},
+      {"text": "None of them"}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": "Another pair of figures floats near the path. Which has rotational symmetry?<br><img width='45%' src='./assests/images/question/12.png'>",
+    "options": [
+      {"text": "Only figure A"},
+      {"text": "Only figure B"},
+      {"text": "Both A and B"},
+      {"text": "None of them"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": "Three pictures glow on a magic stone. Which one shows symmetry?",
+    "options": [
+       {"image": "./assests/images/option/5.png"},
+      {"image": "./assests/images/option/6.png"},
+      {"image": "./assests/images/option/7.png"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": "Which picture shows symmetry?",
+    "options": [
+       {"image": "./assests/images/option/8.png"},
+      {"image": "./assests/images/option/9.png"},
+      {"image": "./assests/images/option/10.png"}
+    ],
+    "answer": 2
+  }
+]
+      }
+  ]
+}
